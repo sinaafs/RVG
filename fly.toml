@@ -1,10 +1,10 @@
-# fly.toml app configuration file generated for rvg-owobwq on 2026-12-19T13:31:09Z
+# fly.toml app configuration file generated for rvg-ex2nca on 2026-12-19T14:00:22Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
-app = 'rvg-owobwq'
-primary_region = 'iad'
+app = 'rvg-ex2nca'
+primary_region = 'fra'
 
 [build]
 [http_service]
